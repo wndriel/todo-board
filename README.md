@@ -46,9 +46,3 @@ todo-board/
 ---
 
 This tool is a space for me to learn and improve my scripting skills. Feel free to explore, take inspiration, or adapt it to your own setup.
-
----
-## 🤝 Credits
-
-Built by **[Hocks](https://github.com/Hocksz)**
-Refined by **[TypoMustakes](https://github.com/TypoMustakes)**
